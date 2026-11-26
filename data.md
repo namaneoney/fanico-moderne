@@ -1,27 +1,66 @@
 # Données – Pressing Fanico Moderne
 
 > Fichier généré automatiquement par l'application. Ne modifiez pas le bloc JSON à la main.
-> Dernière mise à jour : 26/11/2026 19:04:00
+> Dernière mise à jour : 26/11/2026 19:35:50
 
-## Commandes (0)
+## Commandes (1)
 
 | Référence | Client | Contact | Statut | Dépôt | Retrait | Détails | À payer | Reste | Code | Position |
 |---|---|---|---|---|---|---|---|---|---|---|
+| CMD-2026-00005 | DIOMANDE  ABIBA | 0779449514 | En attente | 2026-11-26 |  | 7 pentalons, 3 chémises, 1 ensemble, 1 boubou, 4 coussins , 2 draps, 2 tricots, 1 sous corp, 1 serviette  | 5200 | 5200 | FN-HMPY27 | 5.32445, -4.00078 |
 
-
-## Codes clients (2)
+## Codes clients (3)
 
 | Code | Nom | Contact | Position |
 |---|---|---|---|
 | FN-VEF6QA | Fanico | 0709405059 | 5.32524, -4.00184 |
 | FN-DJP9C3 | Fanico | 0151397982 | 5.32298, -4.00076 |
+| FN-HMPY27 | DIOMANDE  ABIBA | 0779449514 | 5.32445, -4.00078 |
 
 ## Données brutes
 
 ```json
 {
- "seq": 4,
- "orders": [],
+ "seq": 5,
+ "orders": [
+  {
+   "id": "351e075s2d0l0q",
+   "lavage": true,
+   "repassage": true,
+   "kg": "8",
+   "prixLavage": "4000",
+   "prixRepassage": "700",
+   "service": true,
+   "prixService": "500",
+   "aPayer": 5200,
+   "dejaPaye": "",
+   "nom": "DIOMANDE  ABIBA",
+   "contact": "0779449514",
+   "depot": "2026-11-26",
+   "retrait": "",
+   "details": [
+    "7 pentalons",
+    "3 chémises",
+    "1 ensemble",
+    "1 boubou",
+    "4 coussins ",
+    "2 draps",
+    "2 tricots",
+    "1 sous corp",
+    "1 serviette "
+   ],
+   "pos": [
+    5.3244525,
+    -4.0007776
+   ],
+   "status": "attente",
+   "code": "FN-HMPY27",
+   "detailsPosition": "",
+   "maj": 1795721747562,
+   "codeFromLookup": false,
+   "ref": "CMD-2026-00005"
+  }
+ ],
  "clients": {
   "FN-VEF6QA": {
    "cree": 1794797819395,
@@ -41,6 +80,16 @@
     -4.0007597
    ],
    "detailsPosition": "Ré de chossé 1ere pote\n"
+  },
+  "FN-HMPY27": {
+   "cree": 1795721750134,
+   "nom": "DIOMANDE  ABIBA",
+   "contact": "0779449514",
+   "pos": [
+    5.3244525,
+    -4.0007776
+   ],
+   "detailsPosition": ""
   }
  }
 }
