@@ -1,13 +1,13 @@
 # Données – Pressing Fanico Moderne
 
 > Fichier généré automatiquement par l'application. Ne modifiez pas le bloc JSON à la main.
-> Dernière mise à jour : 26/11/2026 21:05:19
+> Dernière mise à jour : 28/11/2026 19:46:10
 
 ## Commandes (1)
 
 | Référence | Client | Contact | Statut | Dépôt | Retrait | Détails | À payer | Reste | Code | Position |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CMD-2026-00005 | DIOMANDE  ABIBA | 0779449514 | En attente | 2026-11-26 |  | 7 pentalons, 3 chémises, 1 ensemble, 1 boubou, 4 coussins , 2 draps, 2 tricots, 1 sous corps, 1 serviette  | 5200 | 5200 | FN-HMPY27 | 5.32445, -4.00078 |
+| CMD-2026-00005 | DIOMANDE  ABIBA | 0779449514 | En attente | 2026-11-26 |  | 7 pentalons, 3 chémises, 1 ensemble, 1 boubou, 4 coussins , 2 draps, 2 tricots, 1 sous corps, 1 serviette  | 5200 | 0 | FN-HMPY27 | 5.32445, -4.00078 |
 
 ## Codes clients (3)
 
@@ -33,7 +33,7 @@
    "service": true,
    "prixService": "500",
    "aPayer": 5200,
-   "dejaPaye": "",
+   "dejaPaye": "5200",
    "nom": "DIOMANDE  ABIBA",
    "contact": "0779449514",
    "depot": "2026-11-26",
@@ -56,7 +56,7 @@
    "status": "attente",
    "code": "FN-HMPY27",
    "detailsPosition": "",
-   "maj": 1795727118581,
+   "maj": 1795895169746,
    "ref": "CMD-2026-00005",
    "codeFromLookup": false
   }
